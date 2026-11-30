@@ -979,7 +979,22 @@ body.legal-open .legal-view{display:block}
       <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h7v2H8v2h8v-2h-2v-2h7c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H3V4h18v12z"/></svg> Configuration d'un poste de travail</h3>
       <p class="ps-intro" style="text-align:left;margin:0 0 1rem;max-width:70ch">Ajout d'une machine dans l'Active Directory, intégration au domaine, déploiement de l'image Windows 11 et configurations complémentaires (logiciels métiers, pare-feu…).</p>
       <div class="doc-grid">
-        <!-- Les procédures de cette catégorie viennent ici (même modèle de carte que dans "Projets scolaires") -->
+        <article class="doc-card" data-type="procedure">
+          <div class="doc-types"><span class="doc-type">Procédure</span></div>
+          <h4>Création d'un PC dans l'Active Directory</h4>
+          <p>Première étape avant la configuration : relevé du dernier numéro d'ordinateur dans GLPI, puis création du compte ordinateur dans l'unité d'organisation de l'agence sur le contrôleur de domaine.</p>
+          <div class="doc-actions">
+          <a class="doc-btn" href="pro-config-creation-pc.pdf" target="_blank" rel="noopener">Voir la procédure (PDF)</a>
+          </div>
+        </article>
+        <article class="doc-card" data-type="procedure">
+          <div class="doc-types"><span class="doc-type">Procédure</span></div>
+          <h4>Configuration d'un PC</h4>
+          <p>Déploiement de l'image Windows avec Clonezilla (BIOS, Secure Boot, restauration), Sysprep, jonction au domaine, pare-feu, BitLocker, VPN FortiClient, puis enregistrement du poste dans GLPI (garantie) et vérification dans SentinelOne.</p>
+          <div class="doc-actions">
+          <a class="doc-btn" href="pro-config-configuration-pc.pdf" target="_blank" rel="noopener">Voir la procédure (PDF)</a>
+          </div>
+        </article>
       </div>
     </section>
 
