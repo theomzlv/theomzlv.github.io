@@ -987,7 +987,38 @@ body.legal-open .legal-view{display:block}
       <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg> Sauvegardes et restauration</h3>
       <p class="ps-intro" style="text-align:left;margin:0 0 1rem;max-width:70ch">Restauration de documents, gestion de Veeam Backup et des cassettes de sauvegarde.</p>
       <div class="doc-grid">
-        <!-- Les procédures de cette catégorie viennent ici (même modèle de carte que dans "Projets scolaires") -->
+        <article class="doc-card" data-type="procedure">
+          <div class="doc-types"><span class="doc-type">Procédure</span></div>
+          <h4>Restauration d'un document classique</h4>
+          <p>Restauration d'un fichier depuis les sauvegardes Veeam Backup : connexion au serveur de restauration, restauration des fichiers invités de SRV-DC01, récupération du document puis renseignement de la fiche des restaurations.</p>
+          <div class="doc-actions">
+          <a class="doc-btn" href="pro-sauvegardes-restauration-document-classique.pdf" target="_blank" rel="noopener">Voir la procédure (PDF)</a>
+          </div>
+        </article>
+        <article class="doc-card" data-type="procedure">
+          <div class="doc-types"><span class="doc-type">Procédure</span></div>
+          <h4>Restauration d'un document dans la GED</h4>
+          <p>Récupération d'un document supprimé depuis la corbeille de l'outil serveur MySQL DIA : recherche du dossier par son code, restauration dans la GED ou en dehors, puis suivi dans la fiche des restaurations.</p>
+          <div class="doc-actions">
+          <a class="doc-btn" href="pro-sauvegardes-restauration-document-ged.pdf" target="_blank" rel="noopener">Voir la procédure (PDF)</a>
+          </div>
+        </article>
+        <article class="doc-card" data-type="procedure">
+          <div class="doc-types"><span class="doc-type">Procédure</span></div>
+          <h4>Restauration sur Microsoft 365</h4>
+          <p>Restauration de mails (Exchange), de sites (SharePoint) ou de fichiers (OneDrive) avec Veeam Backup for Microsoft 365 : authentification par certificat, restauration vers la boîte d'origine et suivi de l'opération.</p>
+          <div class="doc-actions">
+          <a class="doc-btn" href="pro-sauvegardes-restauration-microsoft-365.pdf" target="_blank" rel="noopener">Voir la procédure (PDF)</a>
+          </div>
+        </article>
+        <article class="doc-card" data-type="procedure">
+          <div class="doc-types"><span class="doc-type">Procédure</span></div>
+          <h4>Restauration depuis une cassette</h4>
+          <p>Restauration d'un fichier sauvegardé sur cassette : protection et changement de la cassette, restauration vers le NAS, import de la sauvegarde (.vbk) dans Veeam, puis restauration classique et copie vers le dossier de transit.</p>
+          <div class="doc-actions">
+          <a class="doc-btn" href="pro-sauvegardes-restauration-cassette.pdf" target="_blank" rel="noopener">Voir la procédure (PDF)</a>
+          </div>
+        </article>
       </div>
     </section>
 
