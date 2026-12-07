@@ -333,9 +333,11 @@ main{position:relative;z-index:1}
 .source-org{background:var(--orange-border);color:#06202a}
 .source-kind{border:1px solid var(--orange-border)}
 .source-card strong{font-size:1.02rem}
-.source-card p{flex:1;font-size:.92rem;opacity:.85}
 .source-link{font-size:.85rem;font-weight:700;overflow-wrap:anywhere}
 .source-empty{color:var(--muted);font-style:italic}
+.source-item{display:flex;flex-direction:column;gap:.8rem}
+.source-note{max-width:68ch;padding-left:1rem;border-left:3px solid var(--orange-border);font-size:1rem;line-height:1.6}
+.source-grid+.source-note{margin-top:1rem}
 
 /* Mentions légales et CGU (page cachée) + pied de page */
 .legal-view{display:none}
@@ -722,66 +724,72 @@ body.legal-open .legal-view{display:block}
         <a class="source-card" href="https://messervices.cyber.gouv.fr/guides/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe" target="_blank" rel="noopener">
           <span class="source-tags"><span class="source-org">ANSSI</span><span class="source-kind">Site web</span></span>
           <strong>Recommandations sur l'authentification multifacteur et les mots de passe</strong>
-          <p>Elle rappelle les fondamentaux de l’authentification multifacteur et précise que l’utilisation de canaux comme le SMS ou de mécanismes faiblement protégés présente des risques d’interception ou d’hameçonnage.</p>
           <span class="source-link">messervices.cyber.gouv.fr &rarr;</span>
         </a>
         <a class="source-card" href="https://messervices.cyber.gouv.fr/documents-guides/anssi-guide-authentification_multifacteur_et_mots_de_passe.pdf" target="_blank" rel="noopener">
           <span class="source-tags"><span class="source-org">ANSSI</span><span class="source-kind">PDF</span></span>
           <strong>Guide ANSSI : authentification multifacteur et mots de passe</strong>
-          <p>Elle rappelle les fondamentaux de l’authentification multifacteur et précise que l’utilisation de canaux comme le SMS ou de mécanismes faiblement protégés présente des risques d’interception ou d’hameçonnage.</p>
           <span class="source-link">messervices.cyber.gouv.fr (PDF) &rarr;</span>
         </a>
       </div>
+      <p class="source-note">Elle rappelle les fondamentaux de l’authentification multifacteur et précise que l’utilisation de canaux comme le SMS ou de mécanismes faiblement protégés présente des risques d’interception ou d’hameçonnage.</p>
       <h4>Sources CNIL</h4>
       <div class="source-grid">
         <a class="source-card" href="https://www.cnil.fr/fr/recommandation-mfa" target="_blank" rel="noopener">
           <span class="source-tags"><span class="source-org">CNIL</span><span class="source-kind">Site web</span></span>
           <strong>Recommandation de la CNIL sur l'authentification multifacteur</strong>
-          <p>Elle explique que tous les facteurs d’authentification n’offrent pas le même niveau de protection et aborde le phénomène de lassitude liée à la MFA lorsque les utilisateurs sont trop souvent sollicités.</p>
           <span class="source-link">cnil.fr &rarr;</span>
         </a>
         <a class="source-card" href="https://www.cnil.fr/sites/cnil/files/2025-03/recommandation_relative_a_l_authentification_multifacteur.pdf" target="_blank" rel="noopener">
           <span class="source-tags"><span class="source-org">CNIL</span><span class="source-kind">PDF</span></span>
           <strong>Recommandation relative à l'authentification multifacteur</strong>
-          <p>Elle explique que tous les facteurs d’authentification n’offrent pas le même niveau de protection et aborde le phénomène de lassitude liée à la MFA lorsque les utilisateurs sont trop souvent sollicités.</p>
           <span class="source-link">cnil.fr (PDF) &rarr;</span>
         </a>
       </div>
+      <p class="source-note">Elle explique que tous les facteurs d’authentification n’offrent pas le même niveau de protection et aborde le phénomène de lassitude liée à la MFA lorsque les utilisateurs sont trop souvent sollicités.</p>
     </div>
 
     <div class="veille-bloc">
       <h3><span class="veille-num">2</span> Méthodes résistantes au phishing</h3>
       <div class="source-grid">
-        <a class="source-card" href="https://fidoalliance.org/how-fido-works/" target="_blank" rel="noopener">
-          <span class="source-tags"><span class="source-org">FIDO Alliance</span><span class="source-kind">Site web</span></span>
-          <strong>Comment fonctionne FIDO (How FIDO works)</strong>
-          <p>Présente le fonctionnement officiel du standard FIDO2 : l’authentification repose sur une paire de clés cryptographiques liée directement à l’adresse du site légitime, ce qui empêche toute connexion sur une fausse page de phishing.</p>
-          <span class="source-link">fidoalliance.org &rarr;</span>
-        </a>
-        <a class="source-card" href="https://www.cnil.fr/fr/recommandation-mfa" target="_blank" rel="noopener">
-          <span class="source-tags"><span class="source-org">CNIL</span><span class="source-kind">Site web</span></span>
-          <strong>Recommandation de la CNIL sur l'authentification multifacteur</strong>
-          <p>Souligne l'intérêt des clés de sécurité matérielles et des mécanismes cryptographiques robustes pour obtenir une authentification réellement résistante au phishing.</p>
-          <span class="source-link">cnil.fr &rarr;</span>
-        </a>
+        <div class="source-item">
+          <a class="source-card" href="https://fidoalliance.org/how-fido-works/" target="_blank" rel="noopener">
+            <span class="source-tags"><span class="source-org">FIDO Alliance</span><span class="source-kind">Site web</span></span>
+            <strong>Comment fonctionne FIDO (How FIDO works)</strong>
+            <span class="source-link">fidoalliance.org &rarr;</span>
+          </a>
+          <p class="source-note">Présente le fonctionnement officiel du standard FIDO2 : l’authentification repose sur une paire de clés cryptographiques liée directement à l’adresse du site légitime, ce qui empêche toute connexion sur une fausse page de phishing.</p>
+        </div>
+        <div class="source-item">
+          <a class="source-card" href="https://www.cnil.fr/fr/recommandation-mfa" target="_blank" rel="noopener">
+            <span class="source-tags"><span class="source-org">CNIL</span><span class="source-kind">Site web</span></span>
+            <strong>Recommandation de la CNIL sur l'authentification multifacteur</strong>
+            <span class="source-link">cnil.fr &rarr;</span>
+          </a>
+          <p class="source-note">Souligne l'intérêt des clés de sécurité matérielles et des mécanismes cryptographiques robustes pour obtenir une authentification réellement résistante au phishing.</p>
+        </div>
       </div>
     </div>
 
     <div class="veille-bloc">
       <h3><span class="veille-num">3</span> Évolution vers le sans mot de passe</h3>
       <div class="source-grid">
-        <a class="source-card" href="https://www.google.com/search?q=https://www.it-connect.fr/%3Fs%3Dpasskeys" target="_blank" rel="noopener">
-          <span class="source-tags"><span class="source-org">IT-Connect</span><span class="source-kind">Site web</span></span>
-          <strong>Articles IT-Connect sur les passkeys</strong>
-          <p>Propose des retours et explications pratiques en français sur l’adoption des passkeys.</p>
-          <span class="source-link">it-connect.fr &rarr;</span>
-        </a>
-        <a class="source-card" href="https://fidoalliance.org/passkeys/" target="_blank" rel="noopener">
-          <span class="source-tags"><span class="source-org">FIDO Alliance</span><span class="source-kind">Site web</span></span>
-          <strong>Les passkeys selon la FIDO Alliance</strong>
-          <p>Présente le principe officiel des passkeys : elles remplacent les mots de passe classiques par une authentification liée à l’appareil.</p>
-          <span class="source-link">fidoalliance.org &rarr;</span>
-        </a>
+        <div class="source-item">
+          <a class="source-card" href="https://www.google.com/search?q=https://www.it-connect.fr/%3Fs%3Dpasskeys" target="_blank" rel="noopener">
+            <span class="source-tags"><span class="source-org">IT-Connect</span><span class="source-kind">Site web</span></span>
+            <strong>Articles IT-Connect sur les passkeys</strong>
+            <span class="source-link">it-connect.fr &rarr;</span>
+          </a>
+          <p class="source-note">Propose des retours et explications pratiques en français sur l’adoption des passkeys.</p>
+        </div>
+        <div class="source-item">
+          <a class="source-card" href="https://fidoalliance.org/passkeys/" target="_blank" rel="noopener">
+            <span class="source-tags"><span class="source-org">FIDO Alliance</span><span class="source-kind">Site web</span></span>
+            <strong>Les passkeys selon la FIDO Alliance</strong>
+            <span class="source-link">fidoalliance.org &rarr;</span>
+          </a>
+          <p class="source-note">Présente le principe officiel des passkeys : elles remplacent les mots de passe classiques par une authentification liée à l’appareil.</p>
+        </div>
       </div>
     </div>
   </section>
